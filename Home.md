@@ -1,8 +1,10 @@
   
 
 * [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall)
-  * [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source)
-  * IMP Manual
+
+* [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source)
+
+* IMP Manual
     * [1: The IMP System](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter1)
     * [2: The IMP Language](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter2)
     * [3: Definition Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter3)
