@@ -1,19 +1,19 @@
   
 
-= [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall) =
+# [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall)
 
-= [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source) =
+# [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source)
 
-= IMP Manual =
- * [1: The IMP System](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter1)
- * [2: The IMP Language](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter2)
- * [3: Definition Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter3)
- * [4: DATA Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter4)
- * [5: Request Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter5)
- * [6: Control Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter6)
- * [7: DELETE Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter7)
- * [8: Graphics Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter8)
- * [9: Application Examples](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter9)
+#IMP Manual
+1.  * [1: The IMP System](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter1)
+1.  * [2: The IMP Language](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter2)
+1.  * [3: Definition Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter3)
+1.  * [4: DATA Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter4)
+1.  * [5: Request Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter5)
+1.  * [6: Control Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter6)
+1.  * [7: DELETE Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter7)
+1.  * [8: Graphics Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter8)
+1.  * [9: Application Examples](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter9)
 
 * Java IMP Manual
  * [Introduction](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_ImpIntro)
