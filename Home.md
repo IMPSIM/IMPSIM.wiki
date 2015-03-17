@@ -1,10 +1,10 @@
   
 
-# [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall)
+##  [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall)
 
-# [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source)
+## [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source)
 
-#IMP Manual
+##IMP Manual
 1. [The IMP System](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter1)
 1. [The IMP Language](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter2)
 1. [Definition Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter3)
@@ -15,7 +15,7 @@
 1. [Graphics Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter8)
 1. [Application Examples](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter9)
 
-# Java IMP Manual
+## Java IMP Manual
 1. [Introduction](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_ImpIntro)
 1. [Expressions](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_expressions)
 1. [Java API](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_JavaAPI)
@@ -37,7 +37,7 @@
   * [YPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointYPin)
   * [ZPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointZPin)
 
-# Standards
+## Standards
  * [Comment Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CommentStandards)
  * [Editing Code](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_EditingCode)
  * [Naming Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_NamingStandards)
@@ -45,15 +45,17 @@
  * [Code Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CodeStandards)
  * [Code Review Check List](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CodeReviewChecklist)
  * [Test Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_TestStandards)
-# [Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_setup)
+
+## [Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_setup)
  * [Core Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CoreSetup)
   * [IDE and Environment Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IDEandEnvironmentSetup)
   * [Maven Install Walkthrough](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_MavenInstallWalkthrough)
  * [Plugin Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_PluginSetup)
   * [Developer Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_pluginDeveloperSetup)
   * [Installation](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_pluginInstallation)
-###[GraphicsSpecification](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_GraphicsSpecification)
-###[Language Specification Guide](https://github.com/IMPSIM/IMPSIM/wiki/LanguageSpecificationGuide)
-###[Options When Drawing A Scene](https://github.com/IMPSIM/IMPSIM/wiki/OptionsWhenDrawingAScene)
-###[GLModelObject](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_GLModelObject)
-###[Imp Graphics Architecture](https://github.com/IMPSIM/IMPSIM/wiki/IMPGraphicsArchitecture)
+
+### [GraphicsSpecification](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_GraphicsSpecification)
+### [Language Specification Guide](https://github.com/IMPSIM/IMPSIM/wiki/LanguageSpecificationGuide)
+### [Options When Drawing A Scene](https://github.com/IMPSIM/IMPSIM/wiki/OptionsWhenDrawingAScene)
+### [GLModelObject](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_GLModelObject)
+### [Imp Graphics Architecture](https://github.com/IMPSIM/IMPSIM/wiki/IMPGraphicsArchitecture)
