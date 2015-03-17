@@ -1,10 +1,10 @@
   
 
-* [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall)
+= [IMP Plugin Install](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IMPPluginInstall) =
 
-* [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source)
+= [Instructions on how to contribute to the imp core](https://github.com/IMPSIM/IMPSIM/wiki/Working_On_Source) =
 
-* IMP Manual
+= IMP Manual =
  * [1: The IMP System](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter1)
  * [2: The IMP Language](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter2)
  * [3: Definition Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter3)
@@ -14,7 +14,8 @@
  * [7: DELETE Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter7)
  * [8: Graphics Statements](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter8)
  * [9: Application Examples](https://github.com/IMPSIM/IMPSIM/wiki/ManualChapter9)
-* [Java IMP Manual](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_toc)
+
+* Java IMP Manual
  * [Introduction](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_ImpIntro)
  * [Expressions](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_expressions)
  * [Java API](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_JavaAPI)
@@ -36,7 +37,7 @@
     * [YPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointYPin)
     * [ZPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointZPin)
 
-* [Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_standards)
+* Standards
     * [Comment Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CommentStandards)
     * [Editing Code](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_EditingCode)
     * [Naming Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_NamingStandards)
