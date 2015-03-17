@@ -35,7 +35,8 @@
            * [XPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointXPin)
            * [YPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointYPin)
            * [ZPin](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_jointZPin)
-  * [Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_standards)
+
+* [Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_standards)
     * [Comment Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CommentStandards)
     * [Editing Code](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_EditingCode)
     * [Naming Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_NamingStandards)
@@ -43,7 +44,7 @@
     * [Code Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CodeStandards)
     * [Code Review Check List](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CodeReviewChecklist)
     * [Test Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_TestStandards)
-  * [Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_setup)
+* [Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_setup)
     * [Core Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CoreSetup)
       * [IDE and Environment Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IDEandEnvironmentSetup)
       * [Maven Install Walkthrough](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_MavenInstallWalkthrough)
