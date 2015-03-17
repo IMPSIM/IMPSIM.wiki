@@ -46,7 +46,7 @@
  * [Code Review Check List](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CodeReviewChecklist)
  * [Test Standards](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_TestStandards)
 
-## [Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_setup)
+## Setup
  * [Core Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_CoreSetup)
   * [IDE and Environment Setup](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_IDEandEnvironmentSetup)
   * [Maven Install Walkthrough](https://github.com/IMPSIM/IMPSIM/wiki/jmanual_MavenInstallWalkthrough)
