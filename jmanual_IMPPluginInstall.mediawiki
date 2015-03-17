@@ -8,8 +8,8 @@ The IMP plugin is in a fully working state where you can install it to your ecli
  #) Go to install new Software under the help menu
  #) Click on the Add button
  #) Specify a name for the site
- #) In the url section put in http://impsim.googlecode.com/svn/update_site
- #) Select the imp plugin that appears and click next
+ #) In the url section enter https://github.com/IMPSIM/IMPSIM/tree/master/update_site/plugins
+ #) Select the IMPPlugIn_1.0.0.201211121045.jar that appears and click next
  #) Click next past the install details.
  #) Accept the license agreement and click finish
  #) It may pop up a box saying are you sure you want continue to install.  Click ok.
